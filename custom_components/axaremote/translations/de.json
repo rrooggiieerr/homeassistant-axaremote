@@ -1,0 +1,20 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Das Gerät ist bereits eingerichtet."
+        },
+        "error": {
+            "cannot_connect": "Verbindung fehlgeschlagen",
+            "unknown": "Unerwarteter Fehler"
+        },
+        "step": {
+            "setup_serial": {
+                "title": "Gerät",
+                "data": {
+                    "serial_port": "Serielle Schnittstelle",
+                    "manual_path": "Oder manuell eingeben"
+                }
+            }
+        }
+    }
+}
